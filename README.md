@@ -2,7 +2,9 @@
 
 Scaffold for a file-based handoff between two agents. The data is synthetic stockroom inventory. This repo has no network services, credentials, or production connections.
 
-The relay is not implemented yet. Nothing under `handoff/` is a completed handoff.
+## Starting scaffold
+
+Before the agents ran, the relay was not implemented yet. Nothing under `handoff/` was a completed handoff.
 
 ## Cases
 
