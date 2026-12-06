@@ -1,0 +1,7 @@
+sku,status,ledger_qty,count_qty
+SKU-1001,match,12,12
+SKU-1002,mismatch,30,28
+SKU-1003,mismatch,8,9
+SKU-1004,match,15,15
+SKU-1005,mismatch,4,3
+SKU-1006,unknown,6,

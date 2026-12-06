@@ -1,0 +1,7 @@
+sku,item,location,unit,ledger_qty
+SKU-1001,"Letter copy paper, 10-ream case",A-01,case,12
+SKU-1002,"Nitrile gloves, size M, box of 100",A-04,box,30
+SKU-1003,"Alkaline AA batteries, 24-pack",B-02,pack,8
+SKU-1004,"Packing tape, 2-inch roll",B-06,roll,15
+SKU-1005,"Fine-point permanent markers, black, box of 12",C-03,box,4
+SKU-1006,"Shipping labels, 4x6, roll of 250",C-07,roll,6

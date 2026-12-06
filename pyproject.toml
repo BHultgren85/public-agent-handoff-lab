@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-handoff-lab"
+version = "0.1.0"
+description = "Scaffold for a file-based agent handoff demo. Synthetic data only."
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+# No importable packages. An explicit empty list stops setuptools from
+# treating fixtures/, handoff/, and reports/ as packages.
+[tool.setuptools]
+packages = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-ra"]

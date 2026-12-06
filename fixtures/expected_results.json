@@ -1,0 +1,54 @@
+{
+  "report_columns": ["sku", "status", "ledger_qty", "count_qty"],
+  "notes": "A SKU with no physical-count row is status unknown. count_qty is null and must stay blank in the report. It is never zero.",
+  "skus": [
+    {
+      "sku": "SKU-1001",
+      "item": "Letter copy paper, 10-ream case",
+      "ledger_qty": 12,
+      "count_qty": 12,
+      "status": "match",
+      "share": "first_three"
+    },
+    {
+      "sku": "SKU-1002",
+      "item": "Nitrile gloves, size M, box of 100",
+      "ledger_qty": 30,
+      "count_qty": 28,
+      "status": "mismatch",
+      "share": "first_three"
+    },
+    {
+      "sku": "SKU-1003",
+      "item": "Alkaline AA batteries, 24-pack",
+      "ledger_qty": 8,
+      "count_qty": 9,
+      "status": "mismatch",
+      "share": "first_three"
+    },
+    {
+      "sku": "SKU-1004",
+      "item": "Packing tape, 2-inch roll",
+      "ledger_qty": 15,
+      "count_qty": 15,
+      "status": "match",
+      "share": "last_three"
+    },
+    {
+      "sku": "SKU-1005",
+      "item": "Fine-point permanent markers, black, box of 12",
+      "ledger_qty": 4,
+      "count_qty": 3,
+      "status": "mismatch",
+      "share": "last_three"
+    },
+    {
+      "sku": "SKU-1006",
+      "item": "Shipping labels, 4x6, roll of 250",
+      "ledger_qty": 6,
+      "count_qty": null,
+      "status": "unknown",
+      "share": "last_three"
+    }
+  ]
+}
